@@ -1,14 +1,15 @@
 # Roadmap: System Prompts Evolution Research
 
-**Version**: 0.1.0 (Initial)  
-**Last Updated**: 2026-07-11
+**Version**: 0.2.0 (Pattern Language Foundation)  
+**Last Updated**: 2026-07-11 (Integrated asgeirtj/system_prompts_leaks corpus + core primitives)
 
-## Phase 1: Foundation & Baseline (Current)
+## Phase 1: Foundation & Baseline (Current — Shifted to Pattern Language First)
 - [x] Project initialization, git setup, GitHub sync
-- [x] Define structure, mission, comparison dimensions
-- [ ] Curate public system prompt examples from major vendors (OpenAI GPT series, o-series; Anthropic Claude; Google Gemini; xAI Grok; others)
-- [ ] Document historical evolution notes (pre-2023 vs post-reasoning models)
-- [ ] Establish core taxonomy of prompt components (persona, rules, tools, reasoning, output schema, safety rails, memory hints)
+- [x] Integrate primary data corpus: asgeirtj/system_prompts_leaks (Anthropic Claude Fable 5 / Code / Design, OpenAI GPT-5.6 / 5.5 Thinking, Cursor 2.0, Copilot, Gemini, etc.)
+- [x] Define core architectural primitives from cross-vendor analysis (Context/State, Validation/Safety, Tooling, Identity)
+- [ ] Build living **Design Patterns & Anti-Patterns Matrix** (the "Volume 8 equivalent") as standardized rubric — columns for Memory/State, Safety/Validation, Tooling/Execution, Identity, Reasoning/Planning, Autonomy, Hidden Assumptions, Attack Surface, etc.
+- [ ] Map primitives explicitly to Codessa concepts (Mnemos Ledger, Epistemic Confidence Layer / ECL, deterministic kernel, skill compiler, event-sourced orchestration)
+- [ ] Establish full taxonomy of prompt components, now grounded in real production examples from the leaks corpus
 
 ## Phase 2: Cross-Vendor Deep Dive
 - [ ] Detailed analysis per vendor:
@@ -53,10 +54,12 @@
 ---
 
 ## Success Metrics
-- Comprehensive coverage of top 5-7 vendors' current flagship prompts
-- Clear, actionable gap list with severity/impact ratings
-- At least 3 concrete, implementable improvement proposals with example artifacts
-- Positive feedback loop: research directly informs user's Codessa prompt/system design decisions
+- Living Design Patterns & Anti-Patterns matrix populated with concrete rows from leaks corpus (initial 4+ primitives)
+- Every subsequent vendor analysis uses the matrix as rubric → direct feed into Codessa OS synthesis
+- Clear mapping of at least 3-4 high-leverage primitives to Codessa layers (Mnemos Ledger, ECL, tool contracts, dynamic identity)
+- Actionable gap list + initial improvement proposals that strengthen deterministic orchestration layer
+
+**Strategic Shift**: Per shared analysis, we prioritize building the pattern language *first* (rather than isolated vendor reports). This ensures all work compounds into reusable kernel-level insights for the Aurelian / Codessa execution spine instead of becoming trivia.
 
 ---
 
